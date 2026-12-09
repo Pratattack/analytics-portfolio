@@ -1,0 +1,72 @@
+project,source_id,document,publication_date_or_month,reporting_period,url
+atlas,A1,Herc historical results,2025-05,FY2020–24,https://www.sec.gov/Archives/edgar/data/1339605/000119312525117961/d37092dex991.htm
+atlas,A2,Herc FY24 leverage,2025-02,FY2024,https://www.sec.gov/Archives/edgar/data/1364479/000136447925000006/herc2024q4earningspresen.htm
+atlas,A3,H&E audited 10-K,2025-02,FY2022–24,https://www.sec.gov/Archives/edgar/data/1339605/000095017025024867/hees-20241231.htm
+atlas,A4,"Merger S-4: forecasts, fairness, terms",2025-03,Pre-bid materials disclosed later,https://www.sec.gov/Archives/edgar/data/1364479/000119312525057826/d897934ds4.htm
+atlas,A5,Herc deal announcement,2025-02-18,Bid,https://www.sec.gov/Archives/edgar/data/1339605/000119312525028734/d851550dex991.htm
+atlas,A6,United Rentals prior bid,2025-01,Bid,https://www.sec.gov/Archives/edgar/data/1339605/000119312525005785/d866014dex991.htm
+atlas,A7,2025 full year results,2026-02,FY2025,https://www.sec.gov/Archives/edgar/data/1364479/000136447926000049/herc2025q4-pressrelease.htm
+atlas,A8,2026 Q3 results,2026-11,9M2026,https://www.sec.gov/Archives/edgar/data/1364479/000162828026067391/herc2026q3-pressrelease.htm
+atlas,A9,Acquisition note & preliminary PPA,2026,FY2025,https://www.sec.gov/Archives/edgar/data/1364479/000136447926000050/R40.htm
+atlas,A10,H&E FY2022 annual report,2023,FY2020–22,https://www.sec.gov/Archives/edgar/data/1339605/000119312523084697/d451097dars.pdf
+atlas,A11,Herc annual report,2025,FY2022–24,https://www.sec.gov/Archives/edgar/data/1364479/000136447925000021/hriannualreport.pdf
+atlas,A12,Herc FY2024 earnings release,2025-02,FY2023–24,https://www.sec.gov/Archives/edgar/data/1364479/000136447925000006/herc2024q4-pressrelease.htm
+atlas,A13,Herc FY2023 10-K,2024-02,FY2021–23,https://www.sec.gov/Archives/edgar/data/1364479/000136447924000006/hri-20231231.htm
+atlas,A14,Herc FY2021 10-K,2022-02,FY2020–21,https://www.sec.gov/Archives/edgar/data/1364479/000136447922000007/hri-20211231.htm
+atlas,A15,H&E FY2023 10-K,2024-02,FY2021–23,https://www.sec.gov/Archives/edgar/data/1339605/000095017024018750/hees-20231231.htm
+atlas,A16,H&E FY2021 10-K,2022-02,FY2020–21,https://www.sec.gov/Archives/edgar/data/1339605/000095017022001961/hees-20211231.htm
+atlas,A17,H&E FY2024 filing timestamp,2025-02-21,FY2024,https://www.sec.gov/Archives/edgar/data/1339605/000095017025024867/0000950170-25-024867-index-headers.html
+atlas,R1,"US merger guidelines, section 2.1",2023-12,Guidance,https://www.justice.gov/atr/herfindahl-hirschman-index
+atlas,R2,S&P corporate methodology overview,2024,Methodology,https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf
+atlas,FIN1,"Herc FY2025 10-K, Note 8 debt",2026-02,2025-12-31,https://s25.q4cdn.com/161720633/files/doc_financials/2025/q4/Herc-2025-Form-10-K-Final.pdf#page=67
+atlas,FIN2,Herc FY25 earnings deck: ratings and debt,2026-02,FY2025,https://www.sec.gov/Archives/edgar/data/1364479/000136447926000049/herc2025q4-earningsprese.htm
+circuit,C1,WESCO 2022 annual report,2023,FY2021–22,https://www.sec.gov/Archives/edgar/data/929008/000119312523098424/d427129dars.pdf
+circuit,C2,WESCO 2025 annual report,2026,FY2023–25,https://www.sec.gov/Archives/edgar/data/929008/000092900826000008/wcc-20251231.htm
+circuit,C3,WESCO Q3 2026 results deck,2026,FY2025; LTM Q3 2026,https://www.sec.gov/Archives/edgar/data/929008/000092900826000029/wcc-3q2026slides.htm
+circuit,C4,Rexel financial statements 2022,2023,FY2021–22,https://www.rexel.com/app/uploads/2025/05/rexel-financial-statements-2022.pdf
+circuit,C5,Rexel registration document 2025,2026,FY2023–25,https://www.rexel.com/app/uploads/2026/03/Rexel-URD-2025-EN.pdf
+circuit,C6,Rexel Q3 2026 sales,2026,9M2026,https://www.rexel.com/en/q3-2026-sales
+circuit,C7,Rexel financial statements,2026-02,FY2024–25,https://www.rexel.com/app/uploads/2026/02/Rexel-Financial-statements-2025-12-EN-v-1102.pdf
+circuit,C8,WESCO–Anixter announcement terms (joint proxy),2020-01,2019E EBITDA,https://investors.wesco.com/static-files/4cd36048-0449-4512-8adc-d636ed7e455b#page=171
+circuit,C9,Rexel GCG acquisition announcement,2026-09-25,2026E EBITDAaL,https://www.rexel.com/en/rexel-to-acquire-gcg
+circuit,C10,WESCO FY2023 annual report,2024-04,FY2021–23,https://www.sec.gov/Archives/edgar/data/929008/000119312524094737/d928776dars.pdf
+circuit,C11,WESCO FY2021 10-K balance sheet,2022-02,FY2020–21,https://www.sec.gov/Archives/edgar/data/929008/000092900822000009/R3.htm
+circuit,C12,Rexel FY2023 URD,2024-03,FY2021–23,https://www.rexel.com/app/uploads/2025/05/2023-universal-registration-document.pdf
+circuit,C13,Rexel FY2021 URD,2022-03-10,FY2020–21,https://www.rexel.com/content/uploads/sites/2/2022/03/rexel-urd-2021-english.pdf
+circuit,C14,Rexel FY2025 release segment sales,2026-02,FY2025,https://www.rexel.com/app/uploads/2026/01/PR-Q4-sales-FY-2025-results.pdf#page=17
+circuit,R1,"US merger guidelines, section 2.1",2023-12,Guidance,https://www.justice.gov/atr/herfindahl-hirschman-index
+circuit,R2,S&P corporate methodology overview,2024,Methodology,https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf
+circuit,MKT1,WESCO year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/stocks/wcc/financials/ratios/
+circuit,MKT2,Grainger year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/stocks/gww/financials/ratios/
+circuit,MKT3,Fastenal year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/stocks/fast/financials/ratios/
+circuit,MKT4,Rexel year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/quote/epa/RXL/financials/ratios/
+circuit,FIN1,Rexel FY2025 debt maturity deck p.23,2026-02,FY2025,https://www.rexel.com/app/uploads/2026/02/Rexel-Fourth-quarter-sales-FY-2025-results.pdf#page=23
+circuit,FIN2,Rexel S&P report,2025-07-21,As of report date,https://www.rexel.com/app/uploads/2026/02/SP-Rating-250721.pdf#page=6
+circuit,C15,Rexel 2021 audited financial statements,2022-02,FY2021–20,https://www.rexel.com/app/uploads/2021/11/rexel-2021-financial-statements-and-consolidated-results.pdf#page=31
+glacier,G1,Nestlé financial statements 2024,2025-02,FY2021–22,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf
+glacier,G2,Nestlé FY2024 results,2025-02,FY2024,https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2024
+glacier,G3,Nestlé FY2025 results and financials,2026-02,FY2025,https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025
+glacier,G4,Danone 2023 AGM notice,2023,FY2021–22,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/shareholdersmeetings/danoneagm2023noticeofmeeting.pdf
+glacier,G5,Danone FY2024 release,2025-02,FY2024,https://www.danone.com/newsroom/press-releases/full-year-results-2024.html
+glacier,G6,Danone FY2025 release,2026-02,FY2025,https://www.danone.com/newsroom/press-releases/full-year-results-2025.html
+glacier,G7,Danone 2025 registration document,2026,FY2024–25,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/registrationdocuments/danoneurdaccessible.pdf
+glacier,G8,Nestlé FY2025 prepared remarks,2026-02-19,FY2025,https://www.nestle.com/sites/default/files/2026-02/full-year-results-prepared-remarks-2025.pdf
+glacier,G9,Nestlé 9M 2026 sales,2026,9M2026,https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026
+glacier,G10,Danone Q3 2026 update,2026,9M2026,https://www.danone.com/newsroom/press-releases/q3-results-2026.html
+glacier,G11,Nestlé FY2023 results,2024-02,FY2023,https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2023
+glacier,G12,Danone FY2023 results,2024-02,FY2023,https://www.danone.com/newsroom/press-releases/2023-full-year-results-danone.html
+glacier,G13,Nestlé audited financial statements,2026-02,FY2024–25,https://www.nestle.com/sites/default/files/2026-02/financial-statements-2025-en.pdf
+glacier,G14,Nestlé annual review,2026-02,FY2024–25,https://www.nestle.com/sites/default/files/2026-02/annual-review-2025-en.pdf
+glacier,G15,"Danone WhiteWave transaction presentation, p. 35",2016-07-07,2016E EBITDA,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-investor-conferences/2016/danone-to-acquire-whitewave/Presentation_Danone_WhiteWave.pdf#page=35
+glacier,G16,Nestlé FY2023 consolidated financial statements,2024-02,FY2022–23,https://www.nestle.com/sites/default/files/2024-02/2023-financial-statements-en.pdf
+glacier,G17,Nestlé FY2021 consolidated financial statements,2022-02,FY2020–21,https://www.nestle.com/sites/default/files/2022-02/2021-financial-statements-en.pdf
+glacier,G18,Danone FY2023 URD,2024-03,FY2022–23,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/registrationdocuments/URDdanone2023interactive.pdf
+glacier,G19,Danone FY2021 URD,2022-03,FY2020–21,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2021/registrationdocuments/URD2021accessibleeng.pdf
+glacier,R1,"US merger guidelines, section 2.1",2023-12,Guidance,https://www.justice.gov/atr/herfindahl-hirschman-index
+glacier,R2,S&P corporate methodology overview,2024,Methodology,https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf
+glacier,MKT1,Nestlé year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/quote/swx/NESN/financials/ratios/
+glacier,MKT2,Unilever year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/stocks/ul/financials/ratios/
+glacier,MKT3,Mondelez year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/stocks/mdlz/financials/ratios/?p=quarterly
+glacier,MKT4,Kimberly-Clark year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/stocks/kmb/financials/ratios/
+glacier,MKT5,Danone year-end valuation ratios,retrieved 2026-12-09,FY2025; vendor basis,https://stockanalysis.com/quote/epa/BN/financials/ratios/
+glacier,FIN1,Nestlé debt issuance prospectus,2025-05,Prospectus date,https://www.nestle.com/sites/default/files/2025-05/nestle-dip-prospectus-may-2025.pdf#page=50

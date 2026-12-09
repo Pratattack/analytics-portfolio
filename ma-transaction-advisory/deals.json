@@ -1,0 +1,1470 @@
+{
+  "atlas": {
+    "title": "Project Atlas | Herc / H&E",
+    "status": "Completed June 2025; retrospective",
+    "date": "19 Feb 2025 signing reconstruction; FY2024 10-K published 21 Feb 2025; post-close observations through Q3 2026",
+    "unit": "USD millions",
+    "buyer": "Herc",
+    "target": "H&E",
+    "base_year": 2024,
+    "buyer_sales": 3568,
+    "buyer_ebitda": 1583,
+    "buyer_debt": 4015,
+    "target_sales": 1516.583,
+    "target_ebitda": 681,
+    "target_debt": 1437,
+    "fx": 1,
+    "price_multiple": 7.72,
+    "debt_pct": 0.8,
+    "synergy": 300,
+    "integration": 200,
+    "rate": 0.065,
+    "leverage_limit": 3.8,
+    "growth": 0.06,
+    "margin": 0.45,
+    "da": 0.29,
+    "capex": 0.3,
+    "wc": 0.05,
+    "tax": 0.25,
+    "wacc": 0.09,
+    "terminal_growth": 0.025,
+    "notes": "H&E EBITDA is management 2024E in S-4, not audited FY result. Bid price multiple approximates offer equity using 2024 weighted diluted shares, plus Dec 2024 net debt; not closing consideration. Funding mix and integration costs are independent assumptions. 300 synergy is announced run-rate EBITDA, not achieved. | FY2024 H&E 10-K filed Feb 21, 2025, two days after signing. Treat FY2024 full-year accounting as reconstructed information, not necessarily publicly available at the bid date.",
+    "history": [
+      [
+        "H&E",
+        "Net income",
+        2022,
+        132.17,
+        "USD",
+        "A3"
+      ],
+      [
+        "H&E",
+        "Net income",
+        2023,
+        169.293,
+        "USD",
+        "A3"
+      ],
+      [
+        "H&E",
+        "Net income",
+        2024,
+        122.982,
+        "USD",
+        "A3"
+      ],
+      [
+        "H&E",
+        "Sales",
+        2020,
+        1006.975,
+        "USD",
+        "A10"
+      ],
+      [
+        "H&E",
+        "Sales",
+        2021,
+        1062.797,
+        "USD",
+        "A10"
+      ],
+      [
+        "H&E",
+        "Sales",
+        2022,
+        1244.518,
+        "USD",
+        "A3"
+      ],
+      [
+        "H&E",
+        "Sales",
+        2023,
+        1469.216,
+        "USD",
+        "A3"
+      ],
+      [
+        "H&E",
+        "Sales",
+        2024,
+        1516.583,
+        "USD",
+        "A3"
+      ],
+      [
+        "Herc",
+        "Adjusted EBITDA",
+        2020,
+        689,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Adjusted EBITDA",
+        2021,
+        895,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Adjusted EBITDA",
+        2022,
+        1227,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Adjusted EBITDA",
+        2023,
+        1452,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Adjusted EBITDA",
+        2024,
+        1583,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Sales",
+        2020,
+        1780,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Sales",
+        2021,
+        2073,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Sales",
+        2022,
+        2740,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Sales",
+        2023,
+        3282,
+        "USD",
+        "A1"
+      ],
+      [
+        "Herc",
+        "Sales",
+        2024,
+        3568,
+        "USD",
+        "A1"
+      ]
+    ],
+    "sources": [
+      [
+        "A1",
+        "Herc historical results",
+        "2025-05",
+        "FY2020\u201324",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000119312525117961/d37092dex991.htm"
+      ],
+      [
+        "A2",
+        "Herc FY24 leverage",
+        "2025-02",
+        "FY2024",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447925000006/herc2024q4earningspresen.htm"
+      ],
+      [
+        "A3",
+        "H&E audited 10-K",
+        "2025-02",
+        "FY2022\u201324",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000095017025024867/hees-20241231.htm"
+      ],
+      [
+        "A4",
+        "Merger S-4: forecasts, fairness, terms",
+        "2025-03",
+        "Pre-bid materials disclosed later",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000119312525057826/d897934ds4.htm"
+      ],
+      [
+        "A5",
+        "Herc deal announcement",
+        "2025-02-18",
+        "Bid",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000119312525028734/d851550dex991.htm"
+      ],
+      [
+        "A6",
+        "United Rentals prior bid",
+        "2025-01",
+        "Bid",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000119312525005785/d866014dex991.htm"
+      ],
+      [
+        "A7",
+        "2025 full year results",
+        "2026-02",
+        "FY2025",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447926000049/herc2025q4-pressrelease.htm"
+      ],
+      [
+        "A8",
+        "2026 Q3 results",
+        "2026-11",
+        "9M2026",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000162828026067391/herc2026q3-pressrelease.htm"
+      ],
+      [
+        "A9",
+        "Acquisition note & preliminary PPA",
+        "2026",
+        "FY2025",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447926000050/R40.htm"
+      ],
+      [
+        "A10",
+        "H&E FY2022 annual report",
+        "2023",
+        "FY2020\u201322",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000119312523084697/d451097dars.pdf"
+      ],
+      [
+        "A11",
+        "Herc annual report",
+        "2025",
+        "FY2022\u201324",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447925000021/hriannualreport.pdf"
+      ],
+      [
+        "A12",
+        "Herc FY2024 earnings release",
+        "2025-02",
+        "FY2023\u201324",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447925000006/herc2024q4-pressrelease.htm"
+      ],
+      [
+        "A13",
+        "Herc FY2023 10-K",
+        "2024-02",
+        "FY2021\u201323",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447924000006/hri-20231231.htm"
+      ],
+      [
+        "A14",
+        "Herc FY2021 10-K",
+        "2022-02",
+        "FY2020\u201321",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447922000007/hri-20211231.htm"
+      ],
+      [
+        "A15",
+        "H&E FY2023 10-K",
+        "2024-02",
+        "FY2021\u201323",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000095017024018750/hees-20231231.htm"
+      ],
+      [
+        "A16",
+        "H&E FY2021 10-K",
+        "2022-02",
+        "FY2020\u201321",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000095017022001961/hees-20211231.htm"
+      ],
+      [
+        "A17",
+        "H&E FY2024 filing timestamp",
+        "2025-02-21",
+        "FY2024",
+        "https://www.sec.gov/Archives/edgar/data/1339605/000095017025024867/0000950170-25-024867-index-headers.html"
+      ],
+      [
+        "R1",
+        "US merger guidelines, section 2.1",
+        "2023-12",
+        "Guidance",
+        "https://www.justice.gov/atr/herfindahl-hirschman-index"
+      ],
+      [
+        "R2",
+        "S&P corporate methodology overview",
+        "2024",
+        "Methodology",
+        "https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf"
+      ],
+      [
+        "FIN1",
+        "Herc FY2025 10-K, Note 8 debt",
+        "2026-02",
+        "2025-12-31",
+        "https://s25.q4cdn.com/161720633/files/doc_financials/2025/q4/Herc-2025-Form-10-K-Final.pdf#page=67"
+      ],
+      [
+        "FIN2",
+        "Herc FY25 earnings deck: ratings and debt",
+        "2026-02",
+        "FY2025",
+        "https://www.sec.gov/Archives/edgar/data/1364479/000136447926000049/herc2025q4-earningsprese.htm"
+      ]
+    ],
+    "segments": {
+      "buyer": [
+        {
+          "name": "Equipment rental",
+          "sales": 3189,
+          "volume": 0.03,
+          "price": 0.02,
+          "evidence": "A11: 2024 rental growth driven by volume and rates; assume slower normalized demand"
+        },
+        {
+          "name": "Used equipment",
+          "sales": 311,
+          "volume": 0.0,
+          "price": 0.01,
+          "evidence": "A11: cyclical fleet disposal, limited growth"
+        },
+        {
+          "name": "New equipment and parts",
+          "sales": 37,
+          "volume": 0.01,
+          "price": 0.01,
+          "evidence": "A11: non-core sales"
+        },
+        {
+          "name": "Service",
+          "sales": 31,
+          "volume": 0.02,
+          "price": 0.02,
+          "evidence": "A11: recurring service demand"
+        }
+      ],
+      "target": [
+        {
+          "name": "Equipment rental",
+          "sales": 1253.325,
+          "volume": 0.035,
+          "price": 0.02,
+          "evidence": "A3: fleet utilization and pricing normalize after 2024"
+        },
+        {
+          "name": "Used equipment",
+          "sales": 139.201,
+          "volume": 0.015,
+          "price": 0.015,
+          "evidence": "A3: remarketing depends on fleet rotation"
+        },
+        {
+          "name": "New equipment",
+          "sales": 55.597,
+          "volume": 0.01,
+          "price": 0.01,
+          "evidence": "A3: lower structural priority"
+        },
+        {
+          "name": "Parts, service and other",
+          "sales": 68.46,
+          "volume": 0.025,
+          "price": 0.02,
+          "evidence": "A3: installed fleet supports service"
+        }
+      ]
+    },
+    "debt_disclosures": [
+      [
+        "Herc combined",
+        2026,
+        26,
+        "USD",
+        "Nominal debt principal",
+        "FIN1"
+      ],
+      [
+        "Herc combined",
+        2027,
+        21,
+        "USD",
+        "Nominal debt principal",
+        "FIN1"
+      ],
+      [
+        "Herc combined",
+        2028,
+        497,
+        "USD",
+        "Nominal debt principal",
+        "FIN1"
+      ],
+      [
+        "Herc combined",
+        2029,
+        819,
+        "USD",
+        "Nominal debt principal",
+        "FIN1"
+      ],
+      [
+        "Herc combined",
+        2030,
+        3713,
+        "USD",
+        "Nominal debt principal",
+        "FIN1"
+      ],
+      [
+        "Herc combined",
+        "2031+",
+        3027,
+        "USD",
+        "Nominal debt principal",
+        "FIN1"
+      ]
+    ],
+    "rating_evidence": [
+      [
+        "Herc",
+        "S&P BB; Moody\u2019s CFR Ba2",
+        "FY2025 deck (Feb 2026)",
+        "FIN2",
+        "Issuer disclosed; not an updated agency action"
+      ]
+    ]
+  },
+  "circuit": {
+    "title": "Project Circuit | WESCO / Rexel",
+    "status": "Hypothetical; no announced deal assumed",
+    "date": "FY2025 financial baseline; 2026 Q3 update",
+    "unit": "USD millions; target EUR millions before FX",
+    "buyer": "WESCO",
+    "target": "Rexel",
+    "base_year": 2025,
+    "buyer_sales": 23510.9,
+    "buyer_ebitda": 1536.5,
+    "buyer_debt": 5224.6,
+    "target_sales": 19414.6,
+    "target_ebitda": 1292.7,
+    "target_debt": 2622.6,
+    "fx": 1.1,
+    "price_multiple": 10,
+    "debt_pct": 0.5,
+    "synergy": 300,
+    "integration": 450,
+    "rate": 0.065,
+    "leverage_limit": 3.5,
+    "growth": 0.04,
+    "margin": 0.07,
+    "da": 0.012,
+    "capex": 0.015,
+    "wc": 0.14,
+    "tax": 0.25,
+    "wacc": 0.09,
+    "terminal_growth": 0.025,
+    "notes": "USD/EUR 1.10 is an assumed conversion, not current spot; multiple is a scenario, not observed trading price. Rexel adjusted current EBITDA/debt measures differ from WESCO adjusted definitions; IFRS 16/US GAAP normalization pending. Synergy and all operating inputs independent scenarios.",
+    "history": [
+      [
+        "Rexel",
+        "Adjusted current EBITDA",
+        2023,
+        1466.9,
+        "EUR",
+        "C5"
+      ],
+      [
+        "Rexel",
+        "Adjusted current EBITDA",
+        2024,
+        1273.5,
+        "EUR",
+        "C5"
+      ],
+      [
+        "Rexel",
+        "Adjusted current EBITDA",
+        2025,
+        1292.7,
+        "EUR",
+        "C5"
+      ],
+      [
+        "Rexel",
+        "Sales",
+        2021,
+        14690.2,
+        "EUR",
+        "C4"
+      ],
+      [
+        "Rexel",
+        "Sales",
+        2022,
+        18701.6,
+        "EUR",
+        "C4"
+      ],
+      [
+        "Rexel",
+        "Sales",
+        2023,
+        19153.4,
+        "EUR",
+        "C5"
+      ],
+      [
+        "Rexel",
+        "Sales",
+        2024,
+        19285.1,
+        "EUR",
+        "C5"
+      ],
+      [
+        "Rexel",
+        "Sales",
+        2025,
+        19414.6,
+        "EUR",
+        "C5"
+      ],
+      [
+        "WESCO",
+        "Sales",
+        2021,
+        18217.512,
+        "USD",
+        "C1"
+      ],
+      [
+        "WESCO",
+        "Sales",
+        2022,
+        21420.116,
+        "USD",
+        "C1"
+      ],
+      [
+        "WESCO",
+        "Sales",
+        2023,
+        22385.2,
+        "USD",
+        "C2"
+      ],
+      [
+        "WESCO",
+        "Sales",
+        2024,
+        21818.8,
+        "USD",
+        "C2"
+      ],
+      [
+        "WESCO",
+        "Sales",
+        2025,
+        23510.9,
+        "USD",
+        "C2"
+      ]
+    ],
+    "sources": [
+      [
+        "C1",
+        "WESCO 2022 annual report",
+        "2023",
+        "FY2021\u201322",
+        "https://www.sec.gov/Archives/edgar/data/929008/000119312523098424/d427129dars.pdf"
+      ],
+      [
+        "C2",
+        "WESCO 2025 annual report",
+        "2026",
+        "FY2023\u201325",
+        "https://www.sec.gov/Archives/edgar/data/929008/000092900826000008/wcc-20251231.htm"
+      ],
+      [
+        "C3",
+        "WESCO Q3 2026 results deck",
+        "2026",
+        "FY2025; LTM Q3 2026",
+        "https://www.sec.gov/Archives/edgar/data/929008/000092900826000029/wcc-3q2026slides.htm"
+      ],
+      [
+        "C4",
+        "Rexel financial statements 2022",
+        "2023",
+        "FY2021\u201322",
+        "https://www.rexel.com/app/uploads/2025/05/rexel-financial-statements-2022.pdf"
+      ],
+      [
+        "C5",
+        "Rexel registration document 2025",
+        "2026",
+        "FY2023\u201325",
+        "https://www.rexel.com/app/uploads/2026/03/Rexel-URD-2025-EN.pdf"
+      ],
+      [
+        "C6",
+        "Rexel Q3 2026 sales",
+        "2026",
+        "9M2026",
+        "https://www.rexel.com/en/q3-2026-sales"
+      ],
+      [
+        "C7",
+        "Rexel financial statements",
+        "2026-02",
+        "FY2024\u201325",
+        "https://www.rexel.com/app/uploads/2026/02/Rexel-Financial-statements-2025-12-EN-v-1102.pdf"
+      ],
+      [
+        "C8",
+        "WESCO\u2013Anixter announcement terms (joint proxy)",
+        "2020-01",
+        "2019E EBITDA",
+        "https://investors.wesco.com/static-files/4cd36048-0449-4512-8adc-d636ed7e455b#page=171"
+      ],
+      [
+        "C9",
+        "Rexel GCG acquisition announcement",
+        "2026-09-25",
+        "2026E EBITDAaL",
+        "https://www.rexel.com/en/rexel-to-acquire-gcg"
+      ],
+      [
+        "C10",
+        "WESCO FY2023 annual report",
+        "2024-04",
+        "FY2021\u201323",
+        "https://www.sec.gov/Archives/edgar/data/929008/000119312524094737/d928776dars.pdf"
+      ],
+      [
+        "C11",
+        "WESCO FY2021 10-K balance sheet",
+        "2022-02",
+        "FY2020\u201321",
+        "https://www.sec.gov/Archives/edgar/data/929008/000092900822000009/R3.htm"
+      ],
+      [
+        "C12",
+        "Rexel FY2023 URD",
+        "2024-03",
+        "FY2021\u201323",
+        "https://www.rexel.com/app/uploads/2025/05/2023-universal-registration-document.pdf"
+      ],
+      [
+        "C13",
+        "Rexel FY2021 URD",
+        "2022-03-10",
+        "FY2020\u201321",
+        "https://www.rexel.com/content/uploads/sites/2/2022/03/rexel-urd-2021-english.pdf"
+      ],
+      [
+        "C14",
+        "Rexel FY2025 release segment sales",
+        "2026-02",
+        "FY2025",
+        "https://www.rexel.com/app/uploads/2026/01/PR-Q4-sales-FY-2025-results.pdf#page=17"
+      ],
+      [
+        "R1",
+        "US merger guidelines, section 2.1",
+        "2023-12",
+        "Guidance",
+        "https://www.justice.gov/atr/herfindahl-hirschman-index"
+      ],
+      [
+        "R2",
+        "S&P corporate methodology overview",
+        "2024",
+        "Methodology",
+        "https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf"
+      ],
+      [
+        "MKT1",
+        "WESCO year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/stocks/wcc/financials/ratios/"
+      ],
+      [
+        "MKT2",
+        "Grainger year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/stocks/gww/financials/ratios/"
+      ],
+      [
+        "MKT3",
+        "Fastenal year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/stocks/fast/financials/ratios/"
+      ],
+      [
+        "MKT4",
+        "Rexel year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/quote/epa/RXL/financials/ratios/"
+      ],
+      [
+        "FIN1",
+        "Rexel FY2025 debt maturity deck p.23",
+        "2026-02",
+        "FY2025",
+        "https://www.rexel.com/app/uploads/2026/02/Rexel-Fourth-quarter-sales-FY-2025-results.pdf#page=23"
+      ],
+      [
+        "FIN2",
+        "Rexel S&P report",
+        "2025-07-21",
+        "As of report date",
+        "https://www.rexel.com/app/uploads/2026/02/SP-Rating-250721.pdf#page=6"
+      ],
+      [
+        "C15",
+        "Rexel 2021 audited financial statements",
+        "2022-02",
+        "FY2021\u201320",
+        "https://www.rexel.com/app/uploads/2021/11/rexel-2021-financial-statements-and-consolidated-results.pdf#page=31"
+      ]
+    ],
+    "segments": {
+      "buyer": [
+        {
+          "name": "Electrical & electronic solutions",
+          "sales": 8955.5,
+          "volume": 0.025,
+          "price": 0.015,
+          "evidence": "C2: electrical demand, lower growth than FY25 organic 7.5%"
+        },
+        {
+          "name": "Communications & security solutions",
+          "sales": 9101,
+          "volume": 0.05,
+          "price": 0.015,
+          "evidence": "C2: data centers drive mix; normalize FY25 organic 16.7%"
+        },
+        {
+          "name": "Utility and broadband solutions",
+          "sales": 5454.4,
+          "volume": 0.005,
+          "price": 0.01,
+          "evidence": "C2: utility demand softness, modest recovery"
+        }
+      ],
+      "target": [
+        {
+          "name": "Europe",
+          "sales": 9403.2,
+          "volume": 0.015,
+          "price": 0.015,
+          "evidence": "C14: mature European markets and energy transition"
+        },
+        {
+          "name": "North America",
+          "sales": 8906.8,
+          "volume": 0.035,
+          "price": 0.015,
+          "evidence": "C14: infrastructure investment and data centers"
+        },
+        {
+          "name": "Asia-Pacific",
+          "sales": 1104.6,
+          "volume": 0.02,
+          "price": 0.015,
+          "evidence": "C14: reported 1104.7; minus 0.1 rounding to group sales"
+        }
+      ]
+    },
+    "valuation_peers": [
+      {
+        "name": "WESCO",
+        "multiple": 12.35,
+        "ticker": "WCC",
+        "rationale": "Acquirer; electrical distribution and data infrastructure",
+        "url": "https://stockanalysis.com/stocks/wcc/financials/ratios/"
+      },
+      {
+        "name": "Grainger",
+        "multiple": 17.07,
+        "ticker": "GWW",
+        "rationale": "Broad MRO distributor; higher margin",
+        "url": "https://stockanalysis.com/stocks/gww/financials/ratios/"
+      },
+      {
+        "name": "Fastenal",
+        "multiple": 25.23,
+        "ticker": "FAST",
+        "rationale": "Industrial distribution; high margin, outlier",
+        "url": "https://stockanalysis.com/stocks/fast/financials/ratios/"
+      },
+      {
+        "name": "Rexel",
+        "multiple": 12.21,
+        "ticker": "RXL",
+        "rationale": "Target reference; excluded from peer range",
+        "url": "https://stockanalysis.com/quote/epa/RXL/financials/ratios/"
+      }
+    ],
+    "market_target_ev": 14224,
+    "market_target_cap": 9825,
+    "debt_disclosures": [
+      [
+        "WESCO",
+        "2026",
+        25,
+        "USD",
+        "Debt principal excluding discount/fees",
+        "C2"
+      ],
+      [
+        "WESCO",
+        "2027\u201328",
+        2655.1,
+        "USD",
+        "Debt principal excluding discount/fees",
+        "C2"
+      ],
+      [
+        "WESCO",
+        "2029\u201330",
+        1497.2,
+        "USD",
+        "Debt principal excluding discount/fees",
+        "C2"
+      ],
+      [
+        "WESCO",
+        "2031+",
+        1652.1,
+        "USD",
+        "Debt principal excluding discount/fees",
+        "C2"
+      ],
+      [
+        "Rexel",
+        2026,
+        483,
+        "EUR",
+        "Securitization",
+        "FIN1"
+      ],
+      [
+        "Rexel",
+        2027,
+        80,
+        "EUR",
+        "Bonds / Schuldschein",
+        "FIN1"
+      ],
+      [
+        "Rexel",
+        2028,
+        856,
+        "EUR",
+        "Securitization",
+        "FIN1"
+      ],
+      [
+        "Rexel",
+        2028,
+        1000,
+        "EUR",
+        "Bonds / Schuldschein",
+        "FIN1"
+      ],
+      [
+        "Rexel",
+        2029,
+        140,
+        "EUR",
+        "Securitization",
+        "FIN1"
+      ],
+      [
+        "Rexel",
+        2029,
+        220,
+        "EUR",
+        "Bonds / Schuldschein",
+        "FIN1"
+      ],
+      [
+        "Rexel",
+        2030,
+        800,
+        "EUR",
+        "Bonds / Schuldschein",
+        "FIN1"
+      ]
+    ],
+    "rating_evidence": [
+      [
+        "Rexel",
+        "S&P BB+ / Stable / B",
+        "2025-07-21",
+        "FIN2",
+        "Historical issuer credit rating; not a new rating"
+      ]
+    ]
+  },
+  "glacier": {
+    "title": "Project Glacier | Nestl\u00e9 / Danone",
+    "status": "Hypothetical; no announced deal assumed",
+    "date": "FY2025 financial baseline; 2026 Q3 update",
+    "unit": "CHF millions; target EUR millions before FX",
+    "buyer": "Nestl\u00e9",
+    "target": "Danone",
+    "base_year": 2025,
+    "buyer_sales": 89490,
+    "buyer_ebitda": 18028.77192982456,
+    "buyer_debt": 51382,
+    "target_sales": 27283,
+    "target_ebitda": 4295,
+    "target_debt": 8431,
+    "fx": 0.95,
+    "price_multiple": 13,
+    "debt_pct": 0.4,
+    "synergy": 900,
+    "integration": 1400,
+    "rate": 0.045,
+    "leverage_limit": 3.0,
+    "growth": 0.04,
+    "margin": 0.165,
+    "da": 0.04,
+    "capex": 0.045,
+    "wc": 0.02,
+    "tax": 0.25,
+    "wacc": 0.075,
+    "terminal_growth": 0.025,
+    "notes": "Nestl\u00e9 estimated EBITDA = CHF51.382bn net debt / management 2.85x leverage; reported net debt and rounded leverage, not reported EBITDA. Danone EBITDA includes impairment effects; not comparable to adjusted Nestl\u00e9. CHF/EUR 0.95 assumed; multiple illustrative, not a market quotation. Synergies not management guidance.",
+    "history": [
+      [
+        "Danone",
+        "EBITDA",
+        2024,
+        4546,
+        "EUR",
+        "G7"
+      ],
+      [
+        "Danone",
+        "EBITDA",
+        2025,
+        4295,
+        "EUR",
+        "G7"
+      ],
+      [
+        "Danone",
+        "Sales",
+        2021,
+        24281,
+        "EUR",
+        "G4"
+      ],
+      [
+        "Danone",
+        "Sales",
+        2022,
+        27661,
+        "EUR",
+        "G4"
+      ],
+      [
+        "Danone",
+        "Sales",
+        2023,
+        27619,
+        "EUR",
+        "G12"
+      ],
+      [
+        "Danone",
+        "Sales",
+        2024,
+        27376,
+        "EUR",
+        "G5"
+      ],
+      [
+        "Danone",
+        "Sales",
+        2025,
+        27283,
+        "EUR",
+        "G6"
+      ],
+      [
+        "Nestl\u00e9",
+        "Sales",
+        2021,
+        87088,
+        "CHF",
+        "G1"
+      ],
+      [
+        "Nestl\u00e9",
+        "Sales",
+        2022,
+        94424,
+        "CHF",
+        "G1"
+      ],
+      [
+        "Nestl\u00e9",
+        "Sales",
+        2023,
+        92998,
+        "CHF",
+        "G11"
+      ],
+      [
+        "Nestl\u00e9",
+        "Sales",
+        2024,
+        91354,
+        "CHF",
+        "G2"
+      ],
+      [
+        "Nestl\u00e9",
+        "Sales",
+        2025,
+        89490,
+        "CHF",
+        "G3"
+      ]
+    ],
+    "sources": [
+      [
+        "G1",
+        "Nestl\u00e9 financial statements 2024",
+        "2025-02",
+        "FY2021\u201322",
+        "https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf"
+      ],
+      [
+        "G2",
+        "Nestl\u00e9 FY2024 results",
+        "2025-02",
+        "FY2024",
+        "https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2024"
+      ],
+      [
+        "G3",
+        "Nestl\u00e9 FY2025 results and financials",
+        "2026-02",
+        "FY2025",
+        "https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025"
+      ],
+      [
+        "G4",
+        "Danone 2023 AGM notice",
+        "2023",
+        "FY2021\u201322",
+        "https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/shareholdersmeetings/danoneagm2023noticeofmeeting.pdf"
+      ],
+      [
+        "G5",
+        "Danone FY2024 release",
+        "2025-02",
+        "FY2024",
+        "https://www.danone.com/newsroom/press-releases/full-year-results-2024.html"
+      ],
+      [
+        "G6",
+        "Danone FY2025 release",
+        "2026-02",
+        "FY2025",
+        "https://www.danone.com/newsroom/press-releases/full-year-results-2025.html"
+      ],
+      [
+        "G7",
+        "Danone 2025 registration document",
+        "2026",
+        "FY2024\u201325",
+        "https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/registrationdocuments/danoneurdaccessible.pdf"
+      ],
+      [
+        "G8",
+        "Nestl\u00e9 FY2025 prepared remarks",
+        "2026-02-19",
+        "FY2025",
+        "https://www.nestle.com/sites/default/files/2026-02/full-year-results-prepared-remarks-2025.pdf"
+      ],
+      [
+        "G9",
+        "Nestl\u00e9 9M 2026 sales",
+        "2026",
+        "9M2026",
+        "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026"
+      ],
+      [
+        "G10",
+        "Danone Q3 2026 update",
+        "2026",
+        "9M2026",
+        "https://www.danone.com/newsroom/press-releases/q3-results-2026.html"
+      ],
+      [
+        "G11",
+        "Nestl\u00e9 FY2023 results",
+        "2024-02",
+        "FY2023",
+        "https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2023"
+      ],
+      [
+        "G12",
+        "Danone FY2023 results",
+        "2024-02",
+        "FY2023",
+        "https://www.danone.com/newsroom/press-releases/2023-full-year-results-danone.html"
+      ],
+      [
+        "G13",
+        "Nestl\u00e9 audited financial statements",
+        "2026-02",
+        "FY2024\u201325",
+        "https://www.nestle.com/sites/default/files/2026-02/financial-statements-2025-en.pdf"
+      ],
+      [
+        "G14",
+        "Nestl\u00e9 annual review",
+        "2026-02",
+        "FY2024\u201325",
+        "https://www.nestle.com/sites/default/files/2026-02/annual-review-2025-en.pdf"
+      ],
+      [
+        "G15",
+        "Danone WhiteWave transaction presentation, p. 35",
+        "2016-07-07",
+        "2016E EBITDA",
+        "https://www.danone.com/content/dam/corp/global/danonecom/investors/en-investor-conferences/2016/danone-to-acquire-whitewave/Presentation_Danone_WhiteWave.pdf#page=35"
+      ],
+      [
+        "G16",
+        "Nestl\u00e9 FY2023 consolidated financial statements",
+        "2024-02",
+        "FY2022\u201323",
+        "https://www.nestle.com/sites/default/files/2024-02/2023-financial-statements-en.pdf"
+      ],
+      [
+        "G17",
+        "Nestl\u00e9 FY2021 consolidated financial statements",
+        "2022-02",
+        "FY2020\u201321",
+        "https://www.nestle.com/sites/default/files/2022-02/2021-financial-statements-en.pdf"
+      ],
+      [
+        "G18",
+        "Danone FY2023 URD",
+        "2024-03",
+        "FY2022\u201323",
+        "https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/registrationdocuments/URDdanone2023interactive.pdf"
+      ],
+      [
+        "G19",
+        "Danone FY2021 URD",
+        "2022-03",
+        "FY2020\u201321",
+        "https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2021/registrationdocuments/URD2021accessibleeng.pdf"
+      ],
+      [
+        "R1",
+        "US merger guidelines, section 2.1",
+        "2023-12",
+        "Guidance",
+        "https://www.justice.gov/atr/herfindahl-hirschman-index"
+      ],
+      [
+        "R2",
+        "S&P corporate methodology overview",
+        "2024",
+        "Methodology",
+        "https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf"
+      ],
+      [
+        "MKT1",
+        "Nestl\u00e9 year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/quote/swx/NESN/financials/ratios/"
+      ],
+      [
+        "MKT2",
+        "Unilever year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/stocks/ul/financials/ratios/"
+      ],
+      [
+        "MKT3",
+        "Mondelez year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/stocks/mdlz/financials/ratios/?p=quarterly"
+      ],
+      [
+        "MKT4",
+        "Kimberly-Clark year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/stocks/kmb/financials/ratios/"
+      ],
+      [
+        "MKT5",
+        "Danone year-end valuation ratios",
+        "retrieved 2026-12-09",
+        "FY2025; vendor basis",
+        "https://stockanalysis.com/quote/epa/BN/financials/ratios/"
+      ],
+      [
+        "FIN1",
+        "Nestl\u00e9 debt issuance prospectus",
+        "2025-05",
+        "Prospectus date",
+        "https://www.nestle.com/sites/default/files/2025-05/nestle-dip-prospectus-may-2025.pdf#page=50"
+      ]
+    ],
+    "segments": {
+      "buyer": [
+        {
+          "name": "Powdered and liquid beverages",
+          "sales": 25144,
+          "volume": 0.012,
+          "price": 0.025,
+          "evidence": "G3: 2025 RIG 0.7%, pricing 6.6%; normalize inflation"
+        },
+        {
+          "name": "Water",
+          "sales": 3128,
+          "volume": 0.01,
+          "price": 0.015,
+          "evidence": "G3: 2025 RIG 1%, pricing 2.9%"
+        },
+        {
+          "name": "Milk products and ice cream",
+          "sales": 9698,
+          "volume": 0.005,
+          "price": 0.015,
+          "evidence": "G3: mature category"
+        },
+        {
+          "name": "Nutrition and health science",
+          "sales": 14304,
+          "volume": 0.017,
+          "price": 0.012,
+          "evidence": "G3: specialty nutrition growth"
+        },
+        {
+          "name": "Prepared dishes and cooking aids",
+          "sales": 10114,
+          "volume": 0.002,
+          "price": 0.012,
+          "evidence": "G3: weaker demand"
+        },
+        {
+          "name": "Confectionery",
+          "sales": 8696,
+          "volume": 0.005,
+          "price": 0.025,
+          "evidence": "G3: pricing moderates from 8.8%"
+        },
+        {
+          "name": "PetCare",
+          "sales": 18406,
+          "volume": 0.022,
+          "price": 0.012,
+          "evidence": "G3: 2025 RIG 2.6%; modest price recovery"
+        }
+      ],
+      "target": [
+        {
+          "name": "Essential dairy and plant-based",
+          "sales": 13158,
+          "volume": 0.016,
+          "price": 0.016,
+          "evidence": "G6: 2025 LFL 3.5%, volume/mix 1.7%"
+        },
+        {
+          "name": "Specialized nutrition",
+          "sales": 9277,
+          "volume": 0.04,
+          "price": 0.017,
+          "evidence": "G6: 2025 LFL 7.4%, volume/mix 5.5%"
+        },
+        {
+          "name": "Waters",
+          "sales": 4848,
+          "volume": 0.012,
+          "price": 0.012,
+          "evidence": "G6: 2025 LFL 1.9%, volume/mix 0.3%"
+        }
+      ]
+    },
+    "valuation_peers": [
+      {
+        "name": "Nestl\u00e9",
+        "multiple": 15.79,
+        "ticker": "NESN",
+        "rationale": "Acquirer; diversified food/beverages",
+        "url": "https://stockanalysis.com/quote/swx/NESN/financials/ratios/"
+      },
+      {
+        "name": "Unilever",
+        "multiple": 13.78,
+        "ticker": "UL",
+        "rationale": "Consumer products; home/personal care exposure",
+        "url": "https://stockanalysis.com/stocks/ul/financials/ratios/"
+      },
+      {
+        "name": "Mondelez",
+        "multiple": 17.63,
+        "ticker": "MDLZ",
+        "rationale": "Branded snacks; different category mix",
+        "url": "https://stockanalysis.com/stocks/mdlz/financials/ratios/?p=quarterly"
+      },
+      {
+        "name": "Kimberly-Clark",
+        "multiple": 12.61,
+        "ticker": "KMB",
+        "rationale": "Staples distribution; paper/hygiene, boundary peer",
+        "url": "https://stockanalysis.com/stocks/kmb/financials/ratios/"
+      },
+      {
+        "name": "Danone",
+        "multiple": 13.07,
+        "ticker": "BN",
+        "rationale": "Target reference; excluded from peer range",
+        "url": "https://stockanalysis.com/quote/epa/BN/financials/ratios/"
+      }
+    ],
+    "market_target_ev": 58403,
+    "market_target_cap": 49156,
+    "debt_disclosures": [
+      [
+        "Danone",
+        2026,
+        1701,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        2026,
+        1357,
+        "EUR",
+        "Short-term instruments",
+        "G7"
+      ],
+      [
+        "Danone",
+        2026,
+        323,
+        "EUR",
+        "Put option liabilities",
+        "G7"
+      ],
+      [
+        "Danone",
+        2027,
+        1600,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        2028,
+        1600,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        2029,
+        1600,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        2029,
+        49,
+        "EUR",
+        "Put option liabilities",
+        "G7"
+      ],
+      [
+        "Danone",
+        2030,
+        1400,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        2031,
+        1569,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        2032,
+        600,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        2033,
+        800,
+        "EUR",
+        "Bond",
+        "G7"
+      ],
+      [
+        "Danone",
+        "Undated",
+        1000,
+        "EUR",
+        "Hybrid financing",
+        "G7"
+      ]
+    ],
+    "rating_evidence": [
+      [
+        "Nestl\u00e9 guaranteed senior long-term obligations",
+        "S&P AA\u2212; Moody\u2019s Aa3",
+        "2025-05",
+        "FIN1",
+        "Historical debt ratings; not post-deal or current issuer ratings"
+      ]
+    ]
+  }
+}

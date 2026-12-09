@@ -1,0 +1,6 @@
+Atlas: reported PPA reconciles exactly to $4,816m; 9 forecast-based exit multiple sensitivity cells matched Python.
+atlas: 96 merger outputs matched independent Python, standalone DCF matched, 1031 formulas present, no cached Excel errors.
+circuit: 96 merger outputs matched independent Python, standalone DCF matched, 1009 formulas present, no cached Excel errors.
+glacier: 96 merger outputs matched independent Python, standalone DCF matched, 1020 formulas present, no cached Excel errors.
+SQL uniqueness: 43 historical extracts, no duplicate keys.
+LIMITATIONS: Cached formula and Python reconciliation only. No independent filing line-by-line verification, full balance-sheet reconciliation, actual market valuation or desktop/mobile browser test yet.

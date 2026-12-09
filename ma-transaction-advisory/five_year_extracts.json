@@ -1,0 +1,5272 @@
+[
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Cash",
+    33,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Diluted average shares",
+    29.4,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Disposal proceeds",
+    199.1,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Gross carrying debt",
+    1781.8,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Gross cash capex",
+    385.5,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Intangibles",
+    295.9,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Net interest expense",
+    92.6,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Operating cash flow",
+    610.9,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "PP&E incl rental fleet",
+    2550.8,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "ROU assets",
+    255.9,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Receivables",
+    301.2,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Reported net income",
+    73.7,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Revenue",
+    1780,
+    "USD",
+    "A1"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Tax expense",
+    20.4,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Total assets",
+    3588.4,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Total equity",
+    742,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Total liabilities",
+    2846.4,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2020,
+    "Trade payables",
+    125.8,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Cash",
+    35.1,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Diluted average shares",
+    30.4,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Disposal proceeds",
+    112,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Gross carrying debt",
+    2042.5,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Gross cash capex",
+    641,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Intangibles",
+    388.7,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Investing cash flow",
+    -960,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Net interest expense",
+    86.3,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Operating cash flow",
+    743,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "PP&E incl rental fleet",
+    2973.7,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "ROU assets",
+    413.7,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Receivables",
+    388.1,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Reported net income",
+    224.1,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Revenue",
+    2073,
+    "USD",
+    "A1"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Tax expense",
+    66.3,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Total assets",
+    4490.4,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Total equity",
+    976.9,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Total liabilities",
+    3513.5,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2021,
+    "Trade payables",
+    280.6,
+    "USD",
+    "A14"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Cash",
+    54,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Disposal proceeds",
+    128,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Gross cash capex",
+    1272,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Investing cash flow",
+    -1682,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Operating cash flow",
+    917,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Receivables",
+    523,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Reported net income",
+    330,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Revenue",
+    2740,
+    "USD",
+    "A1"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Total assets",
+    5957,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Total equity",
+    1108,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Total liabilities",
+    4849,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2022,
+    "Trade payables",
+    318,
+    "USD",
+    "A13"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Adjusted EBITDA",
+    1452,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Cash",
+    71,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Cash dividends",
+    73,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "D&A",
+    755,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Diluted average shares",
+    28.7,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Disposal proceeds",
+    340,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "FX / other cash movements",
+    0,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Financing cash flow",
+    512,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Gross cash capex",
+    1476,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Intangibles",
+    467,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Investing cash flow",
+    -1581,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Net interest expense",
+    224,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Operating cash flow",
+    1086,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "PP&E incl rental fleet",
+    4296,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "ROU assets",
+    665,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Receivables",
+    563,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Reported net income",
+    347,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Revenue",
+    3282,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Tax expense",
+    100,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Total assets",
+    7061,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Total equity",
+    1273,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2023,
+    "Total liabilities",
+    5788,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Adjusted EBITDA",
+    1583,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Cash",
+    83,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Cash dividends",
+    77,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "D&A",
+    806,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Diluted average shares",
+    28.5,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Disposal proceeds",
+    298,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "FX / other cash movements",
+    -1,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Financing cash flow",
+    299,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Gross carrying debt",
+    4090,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Gross cash capex",
+    1209,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Intangibles",
+    572,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Investing cash flow",
+    -1511,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Net interest expense",
+    260,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Operating cash flow",
+    1225,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "PP&E incl rental fleet",
+    4779,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "ROU assets",
+    852,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Receivables",
+    589,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Reported net income",
+    211,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Revenue",
+    3568,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Tax expense",
+    80,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Total assets",
+    7877,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Total equity",
+    1396,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Total liabilities",
+    6481,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "buyer",
+    "Herc",
+    2024,
+    "Trade payables",
+    248,
+    "USD",
+    "A11, A2, A12 | 2024 annual report pp. 41\u201344, 2024 earnings presentation"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Cash",
+    310.882,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Gross carrying debt",
+    1248.58,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Intangibles",
+    28.961,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Inventory",
+    41.89,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Net interest expense",
+    61.79,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Operating cash flow",
+    286.016,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "PP&E incl rental fleet",
+    1098.342,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "ROU assets",
+    152.662,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Receivables",
+    150.502,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Reported operating income",
+    43.412,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Revenue",
+    1006.975,
+    "USD",
+    "A10"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Tax expense",
+    -13.428,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Total assets",
+    1980.484,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Total equity",
+    238.233,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Total liabilities",
+    1742.251,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2020,
+    "Trade payables",
+    75.262,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Cash",
+    357.296,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Disposal proceeds",
+    145.784,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Financing cash flow",
+    -42.183,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Gross carrying debt",
+    1260.891,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Gross cash capex",
+    452.704,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Intangibles",
+    24.991,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Inventory",
+    75.299,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Investing cash flow",
+    -170.975,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Net interest expense",
+    53.758,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Operating cash flow",
+    259.572,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "PP&E incl rental fleet",
+    1228.737,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "ROU assets",
+    151.222,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Receivables",
+    157.226,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Reported net income",
+    102.54,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Reported operating income",
+    132.32,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Revenue",
+    1062.797,
+    "USD",
+    "A10"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Tax expense",
+    21.16,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Total assets",
+    2080.447,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Total equity",
+    303.382,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Total liabilities",
+    1777.065,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2021,
+    "Trade payables",
+    95.604,
+    "USD",
+    "A16"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Cash",
+    81.33,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Disposal proceeds",
+    107.315,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Financing cash flow",
+    -42.667,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Gross cash capex",
+    515.886,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Investing cash flow",
+    -546.537,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Operating cash flow",
+    313.238,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Reported net income",
+    132.17,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Revenue",
+    1244.518,
+    "USD",
+    "A3"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Total assets",
+    2291.699,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Total equity",
+    401.042,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2022,
+    "Total liabilities",
+    1890.657,
+    "USD",
+    "A15"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Cash",
+    8.5,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Cash dividends",
+    40.039,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "D&A",
+    388.174,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Diluted average shares",
+    36.329,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Disposal proceeds",
+    168.335,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "FX / other cash movements",
+    0,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Financing cash flow",
+    130.449,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Gross carrying debt",
+    1424.494,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Gross cash capex",
+    745.832,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Intangibles",
+    32.576,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Inventory",
+    109.931,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Investing cash flow",
+    -608.762,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Net interest expense",
+    60.891,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Operating cash flow",
+    405.483,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "PP&E incl rental fleet",
+    1940.351,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "ROU assets",
+    179.594,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Receivables",
+    247.43,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Reported net income",
+    169.293,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Reported operating income",
+    276.704,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Revenue",
+    1469.216,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Tax expense",
+    53.904,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Total assets",
+    2639.886,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Total equity",
+    534.289,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Total liabilities",
+    2105.597,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2023,
+    "Trade payables",
+    85.486,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Cash",
+    16.413,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Cash dividends",
+    40.209,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "D&A",
+    433.577,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Diluted average shares",
+    36.505,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Disposal proceeds",
+    149.995,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "FX / other cash movements",
+    0,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Financing cash flow",
+    -28.646,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Gross carrying debt",
+    1443.599,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Gross cash capex",
+    451.258,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Intangibles",
+    63.411,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Inventory",
+    12.976,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Investing cash flow",
+    -459.042,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Net interest expense",
+    72.954,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Operating cash flow",
+    495.601,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "PP&E incl rental fleet",
+    2084.481,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "ROU assets",
+    219.743,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Receivables",
+    248.643,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Reported net income",
+    122.982,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Reported operating income",
+    229.311,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Revenue",
+    1516.583,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Tax expense",
+    39.564,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Total assets",
+    2795.53,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Total equity",
+    622.48,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Total liabilities",
+    2173.05,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "atlas",
+    "target",
+    "H&E",
+    2024,
+    "Trade payables",
+    45.149,
+    "USD",
+    "A3 | 2024 10-K pp. 50\u201353; USD thousands converted to millions"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Cash",
+    212.583,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Gross carrying debt",
+    4711.07,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Intangibles",
+    1944.141,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Inventory",
+    2666.219,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Investing cash flow",
+    2.5,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Operating cash flow",
+    67.1,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "PP&E incl rental fleet",
+    379.012,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "ROU assets",
+    530.863,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Receivables",
+    2957.613,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Revenue",
+    18217.512,
+    "USD",
+    "C1"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Total assets",
+    12617.699,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Total equity",
+    3776.211,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Total liabilities",
+    8841.488,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2021,
+    "Trade payables",
+    2140.251,
+    "USD",
+    "C11"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Cash",
+    527.3,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Inventory",
+    3498.8,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Investing cash flow",
+    -283.6,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Operating cash flow",
+    11.0,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Reported net income",
+    862.1,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Revenue",
+    21420.116,
+    "USD",
+    "C1"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Total assets",
+    14811.7,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Total equity",
+    4449.6,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2022,
+    "Total liabilities",
+    10362.1,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Cash",
+    524.1,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Inventory",
+    3572.1,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Investing cash flow",
+    -89.6,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Operating cash flow",
+    493.2,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Reported net income",
+    766.1,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Revenue",
+    22385.2,
+    "USD",
+    "C2"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Total assets",
+    15060.9,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Total equity",
+    5031.9,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2023,
+    "Total liabilities",
+    10029,
+    "USD",
+    "C10"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Cash",
+    702.6,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Cash dividends",
+    138.9,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "D&A",
+    183.2,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "FX / other cash movements",
+    -34.8,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Financing cash flow",
+    -928.3,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Gross carrying debt",
+    5065,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Gross cash capex",
+    94.7,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Intangibles",
+    1835.9,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Inventory",
+    3501.7,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Investing cash flow",
+    40.4,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Net income common shareholders",
+    660.2,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Net interest expense",
+    364.9,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Operating cash flow",
+    1101.2,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "PP&E incl rental fleet",
+    442.9,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "ROU assets",
+    735.1,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Receivables",
+    3454.4,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Reported net income",
+    719.4,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Reported operating income",
+    1223.2,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Revenue",
+    21818.8,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Tax expense",
+    231.6,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Total assets",
+    15061.4,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Total equity",
+    4965.5,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Total liabilities",
+    10095.9,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2024,
+    "Trade payables",
+    2670.6,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Cash",
+    604.8,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Cash dividends",
+    115.7,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "D&A",
+    197.6,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "FX / other cash movements",
+    10.6,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Financing cash flow",
+    -92.7,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Gross carrying debt",
+    5781.4,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Gross cash capex",
+    99.8,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Intangibles",
+    1769.2,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Inventory",
+    4008.8,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Investing cash flow",
+    -140.7,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Net income common shareholders",
+    645.8,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Net interest expense",
+    386.7,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Operating cash flow",
+    125,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "PP&E incl rental fleet",
+    466.8,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "ROU assets",
+    888.3,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Receivables",
+    4069.6,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Reported net income",
+    642.5,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Reported operating income",
+    1233,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Revenue",
+    23510.9,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Tax expense",
+    213.4,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Total assets",
+    16494.9,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Total equity",
+    5026.4,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Total liabilities",
+    11468.5,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "buyer",
+    "WESCO",
+    2025,
+    "Trade payables",
+    3030.5,
+    "USD",
+    "C2 | 2025 10-K pp. 46\u201350"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Cash",
+    573.5,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "D&A incl impairment",
+    315.6,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Disposal proceeds",
+    6.1,
+    "EUR",
+    "C13"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Gross carrying debt",
+    2122.9,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Gross cash capex",
+    109.3,
+    "EUR",
+    "C13"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Intangibles",
+    1159,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Inventory",
+    2057.2,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Operating cash flow",
+    717.7,
+    "EUR",
+    "C13"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "PP&E incl rental fleet",
+    271.9,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "ROU assets",
+    1047.1,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Receivables",
+    2353.2,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Reported operating income",
+    911.8,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Revenue",
+    14690.2,
+    "EUR",
+    "C4"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Total assets",
+    11553.7,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Total equity",
+    4560.8,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Total liabilities",
+    6992.9,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2021,
+    "Trade payables",
+    2170,
+    "EUR",
+    "C15"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Cash",
+    895.4,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Disposal proceeds",
+    5.9,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Financing cash flow",
+    -286.6,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Gross carrying debt",
+    2308.6,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Gross cash capex",
+    131.4,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Inventory",
+    2275.4,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Investing cash flow",
+    -182.1,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Operating cash flow",
+    840.1,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Receivables",
+    2617,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Revenue",
+    18701.6,
+    "EUR",
+    "C4"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Total assets",
+    12909.7,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Total equity",
+    5281.8,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Total liabilities",
+    7627.8,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2022,
+    "Trade payables",
+    2371.8,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Cash",
+    912.7,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Disposal proceeds",
+    4.8,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Financing cash flow",
+    -200.8,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Gross carrying debt",
+    2821.6,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Gross cash capex",
+    158.2,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Inventory",
+    2386.4,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Investing cash flow",
+    -709.3,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Operating cash flow",
+    942.1,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Receivables",
+    2623.8,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Revenue",
+    19153.4,
+    "EUR",
+    "C5"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Total assets",
+    13649.6,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Total equity",
+    5531.1,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Total liabilities",
+    8118.5,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2023,
+    "Trade payables",
+    2299.3,
+    "EUR",
+    "C12"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Cash",
+    883.3,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "D&A incl impairment",
+    490.5,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Disposal proceeds",
+    6.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "FX / other cash movements",
+    22.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Financing cash flow",
+    -363.6,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Gross carrying debt",
+    3205.8,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Gross cash capex",
+    132.1,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Intangibles",
+    1675.1,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Inventory",
+    2485.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Investing cash flow",
+    -565.4,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Net income common shareholders",
+    339.1,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Net interest expense",
+    207.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Operating cash flow",
+    876.9,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "PP&E incl rental fleet",
+    368.3,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "ROU assets",
+    1381.4,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Receivables",
+    2694.4,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Reported net income",
+    341,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Reported operating income",
+    845.9,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Revenue",
+    19285.1,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Tax expense",
+    297.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Total assets",
+    14408.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Total equity",
+    5569.9,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Total liabilities",
+    8838.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2024,
+    "Trade payables",
+    2305.4,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Cash",
+    1037.5,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "D&A incl impairment",
+    464.5,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Disposal proceeds",
+    9.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "FX / other cash movements",
+    -25.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Financing cash flow",
+    -215.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Gross carrying debt",
+    3605.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Gross cash capex",
+    145.5,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Intangibles",
+    1659.3,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Inventory",
+    2364.1,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Investing cash flow",
+    -400.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Net income common shareholders",
+    588.9,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Net interest expense",
+    214.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Operating cash flow",
+    795.8,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "PP&E incl rental fleet",
+    353.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "ROU assets",
+    1342.2,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Receivables",
+    2682,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Reported net income",
+    591.4,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Reported operating income",
+    1061.6,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Revenue",
+    19414.6,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Tax expense",
+    256,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Total assets",
+    14366.6,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Total equity",
+    5405.7,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Total liabilities",
+    8960.9,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "circuit",
+    "target",
+    "Rexel",
+    2025,
+    "Trade payables",
+    2170.9,
+    "EUR",
+    "C7 | 2025 consolidated financial statements pp. 24, 26\u201327"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Cash",
+    6988,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "D&A",
+    3440,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Gross carrying debt",
+    46574,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Gross cash capex",
+    5341,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Intangibles",
+    22223,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Inventory",
+    11982,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Operating cash flow",
+    13864,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "PP&E incl rental fleet",
+    28345,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Receivables",
+    11155,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Reported operating income",
+    11679,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Revenue",
+    87088,
+    "CHF",
+    "G1"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Total assets",
+    139142,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Total equity",
+    53727,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Total liabilities",
+    85415,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2021,
+    "Trade payables",
+    20907,
+    "CHF",
+    "G17"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Cash",
+    5511,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "D&A",
+    3541,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Gross carrying debt",
+    54312,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Gross cash capex",
+    5361,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Intangibles",
+    20237,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Inventory",
+    15019,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Operating cash flow",
+    11907,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "PP&E incl rental fleet",
+    30141,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Receivables",
+    11116,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Reported net income",
+    9596,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Reported operating income",
+    12326,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Revenue",
+    94424,
+    "CHF",
+    "G1"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Total assets",
+    135182,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Total equity",
+    42792,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Total liabilities",
+    92390,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2022,
+    "Trade payables",
+    20523,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Cash",
+    4816,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "D&A",
+    3458,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Gross carrying debt",
+    55241,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Gross cash capex",
+    6203,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Intangibles",
+    18225,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Inventory",
+    11896,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Operating cash flow",
+    15941,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "PP&E incl rental fleet",
+    30467,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Receivables",
+    10995,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Reported net income",
+    11509,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Reported operating income",
+    14063,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Revenue",
+    92998,
+    "CHF",
+    "G11"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Total assets",
+    126550,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Total equity",
+    36387,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Total liabilities",
+    90163,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2023,
+    "Trade payables",
+    19204,
+    "CHF",
+    "G16"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Basic average shares",
+    2596,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Cash",
+    5556,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "D&A",
+    3582,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Gross carrying debt",
+    63560,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Gross cash capex",
+    5963,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Intangibles",
+    19245,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Inventory",
+    13260,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Net income common shareholders",
+    10884,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Operating cash flow",
+    16675,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "PP&E incl rental fleet",
+    33706,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Receivables",
+    11251,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Reported operating income",
+    14724,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Revenue",
+    91354,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Tax expense",
+    3314,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Total assets",
+    139264,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Total equity",
+    36693,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Total liabilities",
+    102571,
+    "CHF",
+    "G13"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Trade payables",
+    21807,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Trading operating profit",
+    14633,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2024,
+    "Underlying trading operating profit",
+    15704,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Basic average shares",
+    2573,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Cash",
+    4579,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "D&A",
+    3633,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Gross carrying debt",
+    57852,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Gross cash capex",
+    4911,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Intangibles",
+    16673,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Inventory",
+    12813,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Net income common shareholders",
+    9033,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Operating cash flow",
+    15904,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "PP&E incl rental fleet",
+    32549,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Receivables",
+    10561,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Reported operating income",
+    12277,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Revenue",
+    89490,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Tax expense",
+    2640,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Total assets",
+    127151,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Total equity",
+    33058,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Total liabilities",
+    94093,
+    "CHF",
+    "G13"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Trade payables",
+    20023,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Trading operating profit",
+    12675,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "buyer",
+    "Nestl\u00e9",
+    2025,
+    "Underlying trading operating profit",
+    14389,
+    "CHF",
+    "G13, G14 | 2025 financial statements pp. 82\u201384 and 5-year review; annual review p. 35"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Cash",
+    659,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Gross cash capex",
+    1043,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Inventory",
+    1982,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Operating cash flow",
+    3474,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Receivables",
+    2862,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Reported net income",
+    1992,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Revenue",
+    24281,
+    "EUR",
+    "G4"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Total assets",
+    45420,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Total equity",
+    17375,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2021,
+    "Total liabilities",
+    28045,
+    "EUR",
+    "G19"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Cash",
+    1051,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Disposal proceeds",
+    30,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Gross carrying debt",
+    14866,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Gross cash capex",
+    873,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Inventory",
+    2619,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Investing cash flow",
+    -749,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Operating cash flow",
+    2964,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Receivables",
+    3272,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Revenue",
+    27661,
+    "EUR",
+    "G4"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Total assets",
+    45281,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Total equity",
+    17992,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Total liabilities",
+    27290,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2022,
+    "Trade payables",
+    4899,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Cash",
+    2363,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Disposal proceeds",
+    15,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Gross carrying debt",
+    16272,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Gross cash capex",
+    847,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Inventory",
+    2341,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Investing cash flow",
+    -834,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Operating cash flow",
+    3442,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Receivables",
+    2919,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Revenue",
+    27619,
+    "EUR",
+    "G12"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Total assets",
+    44486,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Total equity",
+    16222,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Total liabilities",
+    28264,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2023,
+    "Trade payables",
+    4779,
+    "EUR",
+    "G18"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Cash",
+    1475,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "D&A incl impairment",
+    1168,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Disposal proceeds",
+    18,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Gross carrying debt",
+    14802,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Gross cash capex",
+    923,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Intangibles",
+    24009,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Inventory",
+    2277,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Net income common shareholders",
+    2021,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Operating cash flow",
+    3831,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "PP&E incl rental fleet",
+    6519,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Receivables",
+    2922,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Recurring operating income",
+    3558,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Reported net income",
+    2100,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Reported operating income",
+    3379,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Revenue",
+    27376,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Total assets",
+    45292,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Total equity",
+    17853,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Total liabilities",
+    27439,
+    "EUR",
+    "G7"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2024,
+    "Trade payables",
+    5147,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Cash",
+    1983,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "D&A incl impairment",
+    1355,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Disposal proceeds",
+    44,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Gross carrying debt",
+    15119,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Gross cash capex",
+    1055,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Intangibles",
+    23136,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Inventory",
+    2325,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Net income common shareholders",
+    1825,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Operating cash flow",
+    3779,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "PP&E incl rental fleet",
+    6445,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Receivables",
+    3042,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Recurring operating income",
+    3665,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Reported net income",
+    1887,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Reported operating income",
+    2940,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Revenue",
+    27283,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Total assets",
+    45071,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Total equity",
+    16970,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Total liabilities",
+    28101,
+    "EUR",
+    "G7"
+  ],
+  [
+    "glacier",
+    "target",
+    "Danone",
+    2025,
+    "Trade payables",
+    5421,
+    "EUR",
+    "G7 | 2025 URD pp. 64, 66\u201368 and p. 48"
+  ]
+]

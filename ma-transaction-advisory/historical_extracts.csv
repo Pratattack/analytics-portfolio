@@ -1,0 +1,44 @@
+project,company,metric,year,value,currency,source_id
+atlas,H&E,Net income,2022,132.17,USD,A3
+atlas,H&E,Net income,2023,169.293,USD,A3
+atlas,H&E,Net income,2024,122.982,USD,A3
+atlas,H&E,Sales,2020,1006.975,USD,A10
+atlas,H&E,Sales,2021,1062.797,USD,A10
+atlas,H&E,Sales,2022,1244.518,USD,A3
+atlas,H&E,Sales,2023,1469.216,USD,A3
+atlas,H&E,Sales,2024,1516.583,USD,A3
+atlas,Herc,Adjusted EBITDA,2020,689,USD,A1
+atlas,Herc,Adjusted EBITDA,2021,895,USD,A1
+atlas,Herc,Adjusted EBITDA,2022,1227,USD,A1
+atlas,Herc,Adjusted EBITDA,2023,1452,USD,A1
+atlas,Herc,Adjusted EBITDA,2024,1583,USD,A1
+atlas,Herc,Sales,2020,1780,USD,A1
+atlas,Herc,Sales,2021,2073,USD,A1
+atlas,Herc,Sales,2022,2740,USD,A1
+atlas,Herc,Sales,2023,3282,USD,A1
+atlas,Herc,Sales,2024,3568,USD,A1
+circuit,Rexel,Adjusted current EBITDA,2023,1466.9,EUR,C5
+circuit,Rexel,Adjusted current EBITDA,2024,1273.5,EUR,C5
+circuit,Rexel,Adjusted current EBITDA,2025,1292.7,EUR,C5
+circuit,Rexel,Sales,2021,14690.2,EUR,C4
+circuit,Rexel,Sales,2022,18701.6,EUR,C4
+circuit,Rexel,Sales,2023,19153.4,EUR,C5
+circuit,Rexel,Sales,2024,19285.1,EUR,C5
+circuit,Rexel,Sales,2025,19414.6,EUR,C5
+circuit,WESCO,Sales,2021,18217.512,USD,C1
+circuit,WESCO,Sales,2022,21420.116,USD,C1
+circuit,WESCO,Sales,2023,22385.2,USD,C2
+circuit,WESCO,Sales,2024,21818.8,USD,C2
+circuit,WESCO,Sales,2025,23510.9,USD,C2
+glacier,Danone,EBITDA,2024,4546,EUR,G7
+glacier,Danone,EBITDA,2025,4295,EUR,G7
+glacier,Danone,Sales,2021,24281,EUR,G4
+glacier,Danone,Sales,2022,27661,EUR,G4
+glacier,Danone,Sales,2023,27619,EUR,G12
+glacier,Danone,Sales,2024,27376,EUR,G5
+glacier,Danone,Sales,2025,27283,EUR,G6
+glacier,Nestlé,Sales,2021,87088,CHF,G1
+glacier,Nestlé,Sales,2022,94424,CHF,G1
+glacier,Nestlé,Sales,2023,92998,CHF,G11
+glacier,Nestlé,Sales,2024,91354,CHF,G2
+glacier,Nestlé,Sales,2025,89490,CHF,G3

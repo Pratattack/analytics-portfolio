@@ -125,3 +125,12 @@ Each project includes pinned raw data, source hashes, reproducible Python, SQL r
 ## Energy pricing and consumer decisions
 
 - [Houston Electricity Plan Audit](projects/2026-10-31/houston-electricity-plan-audit/): audited pricing rules, threshold effects and equal-consumption scenarios.
+
+## M&A and Transaction Advisory
+
+Independent research release v0.4 (December 9, 2026). Three transaction screens with editable Excel models, 18-slide presentations, memoranda, a simulator and reproducible validation. Technical tests passed; market-date comps, full statement detail and legal/credit diligence remain incomplete. See the [methodology and limitations](ma-transaction-advisory/README.md) and [gate assessment](ma-transaction-advisory/GATE_REVIEW.md).
+
+- [Project Atlas: Herc / H&E Rentals](ma-transaction-advisory/atlas/memo.md) — completed transaction retrospective.
+- [Project Circuit: WESCO / Rexel](ma-transaction-advisory/circuit/memo.md) — hypothetical cross-border acquisition.
+- [Project Glacier: Nestlé / Danone](ma-transaction-advisory/glacier/memo.md) — hypothetical strategic acquisition.
+

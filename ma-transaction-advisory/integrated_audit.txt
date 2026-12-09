@@ -1,0 +1,8 @@
+Case 1: 1170 independently checked cells, no cached formula errors.
+Case 2: 1170 independently checked cells, no cached formula errors.
+Case 3: 1170 independently checked cells, no cached formula errors.
+Case 4: 1170 independently checked cells, no cached formula errors.
+Total: 4680 Python/Excel comparisons plus 312 JavaScript/Excel dashboard comparisons across 12 cases.
+atlas: 30 sheets, 1031 formulas. Base selector saved.
+circuit: 28 sheets, 1009 formulas. Base selector saved.
+glacier: 28 sheets, 1020 formulas. Base selector saved.

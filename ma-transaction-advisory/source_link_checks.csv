@@ -1,0 +1,72 @@
+source_id,url,direct_open_status
+atlas/A1,https://www.sec.gov/Archives/edgar/data/1339605/000119312525117961/d37092dex991.htm,RETRIEVED
+atlas/A2,https://www.sec.gov/Archives/edgar/data/1364479/000136447925000006/herc2024q4earningspresen.htm,RETRIEVED
+atlas/A3,https://www.sec.gov/Archives/edgar/data/1339605/000095017025024867/hees-20241231.htm,RETRIEVED
+atlas/A4,https://www.sec.gov/Archives/edgar/data/1364479/000119312525057826/d897934ds4.htm,RETRIEVED
+atlas/A5,https://www.sec.gov/Archives/edgar/data/1339605/000119312525028734/d851550dex991.htm,RETRIEVED
+atlas/A6,https://www.sec.gov/Archives/edgar/data/1339605/000119312525005785/d866014dex991.htm,RETRIEVED
+atlas/A7,https://www.sec.gov/Archives/edgar/data/1364479/000136447926000049/herc2025q4-pressrelease.htm,RETRIEVED
+atlas/A8,https://www.sec.gov/Archives/edgar/data/1364479/000162828026067391/herc2026q3-pressrelease.htm,RETRIEVED
+atlas/A9,https://www.sec.gov/Archives/edgar/data/1364479/000136447926000050/R40.htm,RETRIEVED
+atlas/A10,https://www.sec.gov/Archives/edgar/data/1339605/000119312523084697/d451097dars.pdf,RETRIEVED
+atlas/A11,https://www.sec.gov/Archives/edgar/data/1364479/000136447925000021/hriannualreport.pdf,DIRECT OPEN FAILED
+atlas/A12,https://www.sec.gov/Archives/edgar/data/1364479/000136447925000006/herc2024q4-pressrelease.htm,RETRIEVED
+atlas/A13,https://www.sec.gov/Archives/edgar/data/1364479/000136447924000006/hri-20231231.htm,RETRIEVED
+atlas/A14,https://www.sec.gov/Archives/edgar/data/1364479/000136447922000007/hri-20211231.htm,RETRIEVED
+atlas/A15,https://www.sec.gov/Archives/edgar/data/1339605/000095017024018750/hees-20231231.htm,RETRIEVED
+atlas/A16,https://www.sec.gov/Archives/edgar/data/1339605/000095017022001961/hees-20211231.htm,RETRIEVED
+atlas/A17,https://www.sec.gov/Archives/edgar/data/1339605/000095017025024867/0000950170-25-024867-index-headers.html,RETRIEVED
+atlas/R1,https://www.justice.gov/atr/herfindahl-hirschman-index,RETRIEVED
+atlas/R2,https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf,RETRIEVED
+atlas/FIN1,https://s25.q4cdn.com/161720633/files/doc_financials/2025/q4/Herc-2025-Form-10-K-Final.pdf#page=67,RETRIEVED
+atlas/FIN2,https://www.sec.gov/Archives/edgar/data/1364479/000136447926000049/herc2025q4-earningsprese.htm,RETRIEVED
+circuit/C1,https://www.sec.gov/Archives/edgar/data/929008/000119312523098424/d427129dars.pdf,DIRECT OPEN FAILED
+circuit/C2,https://www.sec.gov/Archives/edgar/data/929008/000092900826000008/wcc-20251231.htm,RETRIEVED
+circuit/C3,https://www.sec.gov/Archives/edgar/data/929008/000092900826000029/wcc-3q2026slides.htm,RETRIEVED
+circuit/C4,https://www.rexel.com/app/uploads/2025/05/rexel-financial-statements-2022.pdf,RETRIEVED
+circuit/C5,https://www.rexel.com/app/uploads/2026/03/Rexel-URD-2025-EN.pdf,DIRECT OPEN FAILED
+circuit/C6,https://www.rexel.com/en/q3-2026-sales,RETRIEVED
+circuit/C7,https://www.rexel.com/app/uploads/2026/02/Rexel-Financial-statements-2025-12-EN-v-1102.pdf,RETRIEVED
+circuit/C8,https://investors.wesco.com/static-files/4cd36048-0449-4512-8adc-d636ed7e455b#page=171,DIRECT OPEN FAILED
+circuit/C9,https://www.rexel.com/en/rexel-to-acquire-gcg,RETRIEVED
+circuit/C10,https://www.sec.gov/Archives/edgar/data/929008/000119312524094737/d928776dars.pdf,RETRIEVED
+circuit/C11,https://www.sec.gov/Archives/edgar/data/929008/000092900822000009/R3.htm,RETRIEVED
+circuit/C12,https://www.rexel.com/app/uploads/2025/05/2023-universal-registration-document.pdf,RETRIEVED
+circuit/C13,https://www.rexel.com/content/uploads/sites/2/2022/03/rexel-urd-2021-english.pdf,RETRIEVED
+circuit/C14,https://www.rexel.com/app/uploads/2026/01/PR-Q4-sales-FY-2025-results.pdf#page=17,RETRIEVED
+circuit/R1,https://www.justice.gov/atr/herfindahl-hirschman-index,RETRIEVED
+circuit/R2,https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf,RETRIEVED
+circuit/MKT1,https://stockanalysis.com/stocks/wcc/financials/ratios/,RETRIEVED
+circuit/MKT2,https://stockanalysis.com/stocks/gww/financials/ratios/,RETRIEVED
+circuit/MKT3,https://stockanalysis.com/stocks/fast/financials/ratios/,RETRIEVED
+circuit/MKT4,https://stockanalysis.com/quote/epa/RXL/financials/ratios/,RETRIEVED
+circuit/FIN1,https://www.rexel.com/app/uploads/2026/02/Rexel-Fourth-quarter-sales-FY-2025-results.pdf#page=23,RETRIEVED
+circuit/FIN2,https://www.rexel.com/app/uploads/2026/02/SP-Rating-250721.pdf#page=6,RETRIEVED
+circuit/C15,https://www.rexel.com/app/uploads/2021/11/rexel-2021-financial-statements-and-consolidated-results.pdf#page=31,RETRIEVED
+glacier/G1,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,RETRIEVED
+glacier/G2,https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2024,RETRIEVED
+glacier/G3,https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025,RETRIEVED
+glacier/G4,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/shareholdersmeetings/danoneagm2023noticeofmeeting.pdf,RETRIEVED
+glacier/G5,https://www.danone.com/newsroom/press-releases/full-year-results-2024.html,DIRECT OPEN FAILED
+glacier/G6,https://www.danone.com/newsroom/press-releases/full-year-results-2025.html,DIRECT OPEN FAILED
+glacier/G7,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/registrationdocuments/danoneurdaccessible.pdf,DIRECT OPEN FAILED
+glacier/G8,https://www.nestle.com/sites/default/files/2026-02/full-year-results-prepared-remarks-2025.pdf,RETRIEVED
+glacier/G9,https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026,RETRIEVED
+glacier/G10,https://www.danone.com/newsroom/press-releases/q3-results-2026.html,RETRIEVED
+glacier/G11,https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2023,DIRECT OPEN FAILED
+glacier/G12,https://www.danone.com/newsroom/press-releases/2023-full-year-results-danone.html,RETRIEVED
+glacier/G13,https://www.nestle.com/sites/default/files/2026-02/financial-statements-2025-en.pdf,RETRIEVED
+glacier/G14,https://www.nestle.com/sites/default/files/2026-02/annual-review-2025-en.pdf,RETRIEVED
+glacier/G15,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-investor-conferences/2016/danone-to-acquire-whitewave/Presentation_Danone_WhiteWave.pdf#page=35,RETRIEVED
+glacier/G16,https://www.nestle.com/sites/default/files/2024-02/2023-financial-statements-en.pdf,RETRIEVED
+glacier/G17,https://www.nestle.com/sites/default/files/2022-02/2021-financial-statements-en.pdf,RETRIEVED
+glacier/G18,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/registrationdocuments/URDdanone2023interactive.pdf,RETRIEVED
+glacier/G19,https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2021/registrationdocuments/URD2021accessibleeng.pdf,DIRECT OPEN FAILED
+glacier/R1,https://www.justice.gov/atr/herfindahl-hirschman-index,RETRIEVED
+glacier/R2,https://www.spglobal.com/content/dam/spglobal/ratings/en/documents/pdfs/041019_howweratenonfinancialcorporateentities.pdf,RETRIEVED
+glacier/MKT1,https://stockanalysis.com/quote/swx/NESN/financials/ratios/,RETRIEVED
+glacier/MKT2,https://stockanalysis.com/stocks/ul/financials/ratios/,RETRIEVED
+glacier/MKT3,https://stockanalysis.com/stocks/mdlz/financials/ratios/?p=quarterly,RETRIEVED
+glacier/MKT4,https://stockanalysis.com/stocks/kmb/financials/ratios/,RETRIEVED
+glacier/MKT5,https://stockanalysis.com/quote/epa/BN/financials/ratios/,RETRIEVED
+glacier/FIN1,https://www.nestle.com/sites/default/files/2025-05/nestle-dip-prospectus-may-2025.pdf#page=50,RETRIEVED
